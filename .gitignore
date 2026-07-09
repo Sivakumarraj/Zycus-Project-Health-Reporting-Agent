@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+generate_pdf.py
+outputs/Project_Health_Agent_Complete_Documentation.pdf
